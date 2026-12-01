@@ -1,4 +1,4 @@
-# Joybuy Happy Hour 2026-11-30
+# Joybuy Happy Hour 2026-12-01
 
 Status: incomplete
 
