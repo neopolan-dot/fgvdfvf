@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Europe/Berlin",
-  "started_at": "2026-12-01T09:26:56+01:00",
+  "started_at": "2026-12-02T16:00:02+01:00",
   "source": "https://m.joybuy.de/marketing/happy-hour",
   "status": "incomplete",
   "slots": [],
@@ -34,7 +34,7 @@
   },
   "reload_http_status": 200,
   "reason": "temporary_service_interruption",
-  "page_text": "\nVorübergehende Dienstunterbrechung\nUnsere Systeme sind derzeit überlastet. Zum Schutz Ihrer Daten haben wir diese Funktion vorübergehend deaktiviert.\nAktualisieren",
+  "page_text": "\nVorübergehende Dienstunterbrechung\nUnsere Systeme sind derzeit überlastet. Zum Schutz Ihrer Daten haben wir diese Funktion vorübergehend deaktiviert.\nAktualisieren\nPrivatsphäre-Einstellungen\nWenn Sie eine Website oder App besuchen, können Informationen in Ihrem Browser gespeichert oder abgerufen werden – meist in Form von Cookies und ähnlichen Technologien. Diese Daten können Sie, Ihre Präferenzen oder Ihr Gerät betreffen und dienen hauptsächlich dazu, die Website wie erwartet funktionieren zu lassen. In der Regel identifizieren sie Sie nicht direkt, ermöglichen jedoch eine personalisiertere Nutzererfahrung. Da wir Ihr Recht auf Privatsphäre respektieren, können Sie bestimmte Arten von Cookies und ähnlichen Technologien blockieren. Weitere Informationen\nAnpassen\nAlle ablehnen\nAlle akzeptieren",
   "error": "temporary_service_interruption",
-  "finished_at": "2026-12-01T09:27:16+01:00"
+  "finished_at": "2026-12-02T16:00:35+01:00"
 }
