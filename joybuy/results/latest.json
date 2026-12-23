@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timezone": "Europe/Berlin",
-  "started_at": "2026-12-22T23:52:33+01:00",
+  "started_at": "2026-12-23T23:44:07+01:00",
   "source": "https://m.joybuy.de/marketing/happy-hour",
   "status": "incomplete",
   "slots": [],
@@ -26,5 +26,5 @@
   "reason": "temporary_service_interruption",
   "page_text": "\nVorübergehende Dienstunterbrechung\nUnsere Systeme sind derzeit überlastet. Zum Schutz Ihrer Daten haben wir diese Funktion vorübergehend deaktiviert.\nAktualisieren",
   "error": "temporary_service_interruption",
-  "finished_at": "2026-12-22T23:52:48+01:00"
+  "finished_at": "2026-12-23T23:44:27+01:00"
 }
